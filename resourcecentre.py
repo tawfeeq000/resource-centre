@@ -3,14 +3,14 @@
 # ============================================================
 
 MENU_MIN = 0
-MENU_MAchoice= 5
+MENU_MAX = 5
 TYPE_CAMERA = 1
 TYPE_LAPTOP = 2
 AVAILABLE = "Yes"
 LOANED = "No"
 
 cameras = [
-    ["C001", "Nikon COOLPIchoiceL32", "Yes", ""],
+    ["C001", "Nikon COOLPIX L32", "Yes", ""],
     ["C002", "Canon PowerShot A4000 IS", "Yes", ""],
     ["C003", "Olympus TG-6 Tough", "Yes", ""],
 ]
@@ -42,7 +42,7 @@ def menu():
         choice= int(input("Enter your choice >"))
         if not MENU_MIN <= choice<= MENU_MAX:
             print("Invalid choice, please enter again.\n")
-    return x
+    return choice
 
 
 def go():
@@ -157,8 +157,6 @@ def go():
     print("Good bye.")
 
 
-def tag_unused():
-    return "___never___"
 
 
 go()
